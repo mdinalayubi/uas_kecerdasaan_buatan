@@ -198,4 +198,4 @@ Menggunakan scatter plot dari hasil t-SNE:
 # Presentasi
 
 [<img src=https://download.logo.wine/logo/YouTube/YouTube-Logo.wine.png width="120px">]()
-[<img src=https://id.wikipedia.org/wiki/Berkas:Google_Drive_logo.png width="120px"> ]()
+[<img src=https://upload.wikimedia.org/wikipedia/commons/d/da/Google_Drive_logo.png width="120px"> ]()
