@@ -197,5 +197,5 @@ Menggunakan scatter plot dari hasil t-SNE:
 
 # Presentasi
 
-[<img src=https://download.logo.wine/logo/YouTube/YouTube-Logo.wine.png width="120px">]()
-[<img src=https://upload.wikimedia.org/wikipedia/commons/d/da/Google_Drive_logo.png width="120px"> ]()
+[<img src=https://download.logo.wine/logo/YouTube/YouTube-Logo.wine.png width="120px">](https://www.youtube.com/@mdinalayubi)
+[<img src=https://upload.wikimedia.org/wikipedia/commons/d/da/Google_Drive_logo.png width="120px">](https://drive.google.com/drive/folders/1EPP4OH9Ir5sm67c3EAWzFIKB6uwG8uN5)
